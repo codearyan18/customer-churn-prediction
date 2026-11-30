@@ -1,4 +1,4 @@
-# Python cache files
+# Python cache
 __pycache__/
 *.pyc
 
@@ -7,11 +7,16 @@ __pycache__/
 
 # Virtual environments
 venv/
+.venv/
 env/
 
-# Environment variables and secrets
-.env
-
-# Operating system files
+# OS files
 .DS_Store
 Thumbs.db
+
+# Secrets
+.env
+
+# Temporary files
+*.tmp
+app_backup.py
